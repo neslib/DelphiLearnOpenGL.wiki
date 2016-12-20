@@ -72,75 +72,75 @@ Since these provide only snippets of code, wherever necessary I will provide a l
 
 ## <a name="Contents"></a>Tutorials Index
 
-* Getting Started
+* 1. Getting Started
   * [OpenGL (ES)](OpenGL (ES))
-  * Creating an OpenGL App
-  * 1.1 Hello Window
-  * 1.2 Hello Triangle
-  * 1.3 Shaders
-  * 1.4 Textures
-  * 1.5 Transformations
-  * 1.6 Coordinate Systems
-  * 1.7 Camera
-  * Review
-* Lighting
-  * Colors
-  * Basic Lighting
-  * Materials
-  * Lighting Maps
-  * Light Casters
-  * Multiple Lights
-  * Review
-* Model Loading
-  * Assimp
-  * Mesh
-  * Model
-* Advanced OpenGL
-  * Depth Testing
-  * Stencil Testing
-  * Blending
-  * Face Culling
-  * Framebuffers
-  * Cubemaps
-  * Advanced Data
-  * Advanced GLSL
-  * Geometry Shader
-  * Instancing
-  * Anti Aliasing
-* Advanced Lighting
-  * Advanced Lighting
-  * Gamma Correction
-  * Shadows
-    * Shadow Mapping
-    * Point Shadows
-    * CSM
-  * Normal Mapping
-  * Parallax Mapping
-  * HDR
-  * Bloom
-  * Deferred Shading
-  * SSAO
-* PBR
-  * Theory
-  * Lighting
-  * IBL
-    * Diffuse Irradiance
-    * Specular IBL
-* In Practive
-  * Debugging
-  * Text Rendering
-  * 2D Game
-    * Breakout
-    * Setting Up
-    * Rendering Sprites
-    * Levels
-    * Collisions
-      * Ball
-      * Collision Detection
-      * Collision Resolution
-    * Particles
-    * Postprocessing
-    * Powerups
-    * Audio
-    * Render Text
-    * Final Thoughts                 
+  * [Creating an OpenGL App](Creating an OpenGL App)
+  * [1.1 Hello Window](1.1 Hello Window)
+  * [1.2 Hello Triangle](1.2 Hello Triangle)
+  * [1.3 Shaders](1.3 Shaders)
+  * [1.4 Textures](1.4 Textures)
+  * [1.5 Transformations](1.5 Transformations)
+  * [1.6 Coordinate Systems](1.6 Coordinate Systems)
+  * [1.7 Camera](1.7 Camera)
+  * [Review](Getting Started Review)
+* 2. Lighting
+  * [2.1 Colors](2.1 Colors)
+  * [2.2 Basic Lighting](2.2 Basic Lighting)
+  * [2.3 Materials](2.3 Materials)
+  * [2.4 Lighting Maps](2.4 Lighting Maps)
+  * [2.5 Light Casters](2.5 Light Casters)
+  * [2.6 Multiple Lights](2.6 Multiple Lights)
+  * [Review](Lighting Review)
+* 3. Model Loading
+  * [3.1 Assimp](3.1 Assimp)
+  * [3.2 Mesh](3.2 Mesh)
+  * [3.3 Model](3.3 Model)
+* 4. Advanced OpenGL
+  * [4.1 Depth Testing](4.1 Depth Testing)
+  * [4.2 Stencil Testing](4.2 Stencil Testing)
+  * [4.3 Blending](4.3 Blending)
+  * [4.4 Face Culling](4.4 Face Culling)
+  * [4.5 Framebuffers](4.5 Framebuffers)
+  * [4.6 Cubemaps](4.6 Cubemaps)
+  * [4.7 Advanced Data](4.7 Advanced Data)
+  * [4.8 Advanced GLSL](4.8 Advanced GLSL)
+  * [4.9 Geometry Shader](4.9 Geometry Shader)
+  * [4.10Instancing](4.10Instancing)
+  * [4.11 Anti Aliasing](4.11 Anti Aliasing)
+* 5. Advanced Lighting
+  * [5.1 Advanced Lighting](5.1 Advanced Lighting)
+  * [5.2 Gamma Correction](5.2 Gamma Correction)
+  * [5.3 Shadows](5.3 Shadows)
+    * [5.3.1 Shadow Mapping](5.3.1 Shadow Mapping)
+    * [5.3.2 Point Shadows](5.3.2 Point Shadows)
+    * [5.3.3 CSM](5.3.3 CSM)
+  * [5.4 Normal Mapping](5.4 Normal Mapping)
+  * [5.5 Parallax Mapping](5.5 Parallax Mapping)
+  * [5.6 HDR](5.6 HDR)
+  * [5.7 Bloom](5.7 Bloom)
+  * [5.8 Deferred Shading](5.8 Deferred Shading)
+  * [5.9 SSAO](5.9 SSAO)
+* 6. PBR
+  * [Theory](Theory)
+  * [6.1 Lighting](6.1 Lighting)
+  * [IBL](IBL)
+    * [Diffuse Irradiance](Diffuse Irradiance)
+    * [Specular IBL](Specular IBL)
+* 7. In Practice
+  * [7.1 Debugging](7.1 Debugging)
+  * [Text Rendering](Text Rendering)
+  * [2D Game](2D Game)
+    * [Breakout](Breakout)
+    * [Setting Up](Setting Up)
+    * [Rendering Sprites](Rendering Sprites)
+    * [Levels](Levels)
+    * [Collisions](Collisions)
+      * [Ball](Ball)
+      * [Collision Detection](Collision Detection)
+      * [Collision Resolution](Collision Resolution)
+    * [Particles](Particles)
+    * [Postprocessing](Postprocessing)
+    * [Powerups](Powerups)
+    * [Audio](Audio)
+    * [Render Text](Render Text)
+    * [Final Thoughts](Final Thoughts)
