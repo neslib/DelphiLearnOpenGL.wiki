@@ -115,5 +115,5 @@ You now learned a bit about OpenGL as a specification and a library, how OpenGL 
 * [OpenGL registry](https://www.opengl.org/registry/): hosts the OpenGL specifications and extensions for all OpenGL versions.
 * [OpenGL ES registry](https://www.khronos.org/registry/gles/): hosts the OpenGL ES specifications and extensions for all OpenGL ES versions.
 
-:arrow_left: [Learn OpenGL(ES) with Delphi](/README.md) | [Contents](/README.md#Contents) | [Creating an OpenGL App](1.0b.CreateApp.md) :arrow_right:
+:arrow_left: [Learn OpenGL(ES) with Delphi](Home) | [Contents](Home#Contents) | [Creating an OpenGL App](Creating an OpenGL App) :arrow_right:
 --- | --- | ---
