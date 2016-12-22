@@ -44,6 +44,10 @@ Put the FastMath and DelphiStb libraries at the same directory level as these tu
     * \DelphiStb
     * \FastMath
 
+## Source Code
+
+The source code for all tutorials can be found in the [Learn OpenGL(ES) with Delphi repository on GitHub](https://github.com/neslib/DelphiLearnOpenGL).
+
 ## Structure
 
 Learn OpenGL(ES) with Delphi is broken down into a number of general subjects. Each subject contains several sections that each explain different concepts in large detail. Each of the subjects can be found in the Tutorial Index below and each tutorial links to the previous and next tutorials. The subjects are taught in a linear fashion (so it is advised to start from the top to the bottom, unless otherwise instructed) where each page explains the background theory and the practical aspects.
