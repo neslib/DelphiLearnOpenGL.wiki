@@ -64,9 +64,9 @@ You actually use the `TPlatform` variable, which is set to the actual class type
 
 For each operating system, there is an additional unit (for example `Sample.Platform.Windows`) that defines the actual platform class (like `TPlatformWindows`).
 
-Below I will present some summaries of what is needed to create an OpenGL context and app on each platform. I don't delve into the details to much since these tutorials are about learing OpenGL and not about learning how to create an application framework. 
+If you are interested in how the platform-specific details of each operating system are handled, then take a look at these units. They are fairly well documented and should give you an idea of what is involved in creating a render view and OpenGL context, and how to respond to mouse/keyboard/touch input.
 
-Feel free to skip the rest of this page and go to the [next tutorial](1.1 Hello Window) if you are not interested in the platform specifics and want to focus on OpenGL only.
+Now, lets create our first app in the [next tutorial](1.1 Hello Window).
 
 If you are interested, then please keep the (documented) source code at hand since the text below refers to the relevant methods.
 
