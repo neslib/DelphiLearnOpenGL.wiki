@@ -19,7 +19,7 @@
   * [2.6 Multiple Lights](2.6 Multiple Lights)
   * [Review](Lighting Review)
 * 3. Model Loading
-  * [3.1 Assimp](3.1 Assimp)
+  * [3.1 OBJ Files](3.1 OBJ Files)
   * [3.2 Mesh](3.2 Mesh)
   * [3.3 Model](3.3 Model)
 * 4. Advanced OpenGL

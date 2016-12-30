@@ -27,5 +27,5 @@ In the next tutorials we'll be adding more advanced shapes to our scene that loo
 * **Flashlight**: a spotlight positioned from the viewer's perspective.
 * **GLSL uniform array**: an array of uniform values. Work just like a C-array, except that they can't be dynamically allocated.
 
-:arrow_left: [2.6 Multiple Lights](2.6 Multiple Lights) | [Contents](Home#Contents) | [3.1 Assimp](3.1 Assimp) :arrow_right:
+:arrow_left: [2.6 Multiple Lights](2.6 Multiple Lights) | [Contents](Home#Contents) | [3.1 OBJ Files](3.1 OBJ Files) :arrow_right:
 --- | --- | ---
